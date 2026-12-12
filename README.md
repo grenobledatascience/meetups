@@ -22,6 +22,8 @@ Gilles, Georgios and Herve
 
 Most presenters are kindly sharing their slide deck with us
 
+[Nov 2026 - From IDs to LLMs: What Actually Helps Modern Recommender Systems, Lessons from Criteo - Artem Betlei](https://github.com/grenobledatascience/meetups#:~:text=From%20IDs%20to%20LLMs.pdf)
+
 [Oct 2026 - An introduction to the fabulous world of LeRobot - Emmanuel Virot](https://github.com/grenobledatascience/meetups/blob/main/2026-10-29_lerobot_tactile.pdf)
 
 [Sept 2026 - Human Parametric Body Mesh Models - Romain Bregier](https://github.com/grenobledatascience/meetups/blob/main/2026_grenobledatascience_rbregier.pdf)
